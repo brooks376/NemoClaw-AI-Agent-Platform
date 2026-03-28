@@ -1,5 +1,13 @@
 # NemoClaw-AI-Agent-Platform
-NemoClaw — NVIDIA's Open-Source Enterprise AI Agent Platform
+   ## NemoClaw — NVIDIA's Open-Source Enterprise AI Agent Platform
+
+<div align=center>
+   
+![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.9+-green.svg)
+![Status](https://img.shields.io/badge/Status-Early_Preview-orange.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+</div>
 
 # NemoClaw
 
@@ -73,25 +81,33 @@ nemoclaw/
   examples/
   docs/
   tests/
-Quickstart
+```
 
 Quickstart
 1. Clone the repo
-bash
+```bash
 git clone https://github.com/yourname/nemoclaw.git
+```
+```bash
 cd nemoclaw
+```
 2. Create a virtual environment
-bash
+```bash
 python -m venv .venv
+```
+```bash
 source .venv/bin/activate
+```
 3. Install dependencies
-bash
+```bash
 pip install -e .
+```
 4. Run the API
-bash
+```bash
 uvicorn nemoclaw.api.main:app --reload
+```
 5. Submit a task
-bash
+```bash
 curl -X POST http://localhost:8000/tasks \
   -H "Content-Type: application/json" \
   -d '{
@@ -102,7 +118,8 @@ curl -X POST http://localhost:8000/tasks \
       "user_id": "u_123"
     }
   }'
-
+```
+```plaintext
 Design principles
 Default-deny tool permissions
 
@@ -136,3 +153,4 @@ Early developer preview.
 
 License
 Apache-2.0
+```
